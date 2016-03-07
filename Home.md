@@ -1,1 +1,2 @@
-Welcome to the android_kernel_samsung_golden wiki!
+#FIX FOR NOT WORKING CAPACITIVE BUTTONS!
+#[-->FIX<--](http://forum.xda-developers.com/showthread.php?t=2409306&page=13)
